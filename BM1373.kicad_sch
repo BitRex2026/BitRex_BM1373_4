@@ -12,14 +12,165 @@
 		(comment 2 "Copyright (c) 2026 BitRex2026")
 	)
 	(lib_symbols
+		(symbol "+0V8_1"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 3.81 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+0V8"
+				(at 0 3.81 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor" "-"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Protoflow_Source" "kicad"
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+0V8_1_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+0V8_1_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "+0V8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "BM1373_1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U10"
-				(at 2.1433 25.4 0)
+			(property "Reference" "U11"
+				(at 2.54 21.336 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -30,7 +181,7 @@
 				)
 			)
 			(property "Value" "BM1373"
-				(at 2.1433 22.86 0)
+				(at 7.874 21.336 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -40,7 +191,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "My_Library:BM1373CC"
+			(property "Footprint" "My_Library:BM1373"
 				(at 16.51 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -134,6 +285,1408 @@
 				)
 			)
 			(symbol "BM1373_1_1_1"
+				(pin passive line
+					(at -17.78 17.78 0)
+					(length 2.54)
+					(name "VDD3_0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 15.24 0)
+					(length 2.54)
+					(name "VDD2_0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 12.7 0)
+					(length 2.54)
+					(name "VDD1_0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 10.16 0)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 7.62 0)
+					(length 2.54)
+					(name "NRSTI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 5.08 0)
+					(length 2.54)
+					(name "CI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -17.78 2.54 0)
+					(length 2.54)
+					(name "RO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 0 0)
+					(length 2.54)
+					(name "CLKI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -2.54 0)
+					(length 2.54)
+					(name "BI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -5.08 0)
+					(length 2.54)
+					(name "ROSC_SEL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -7.62 0)
+					(length 2.54)
+					(name "LITE_PAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -17.78 -10.16 0)
+					(length 2.54)
+					(name "INV_CLKO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -12.7 0)
+					(length 2.54)
+					(name "PLL_VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -15.24 0)
+					(length 2.54)
+					(name "VDDIO_08_0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -17.78 0)
+					(length 2.54)
+					(name "VDDIO_12_0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -17.78 180)
+					(length 2.54)
+					(name "VDDIO_12_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -15.24 180)
+					(length 2.54)
+					(name "VDDIO_08_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -12.7 180)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 17.78 -10.16 180)
+					(length 2.54)
+					(name "PIN_MODE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 17.78 -7.62 180)
+					(length 2.54)
+					(name "TEMP_P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 17.78 -5.08 180)
+					(length 2.54)
+					(name "TEMP_N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -2.54 180)
+					(length 2.54)
+					(name "BO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 0 180)
+					(length 2.54)
+					(name "CLKO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 17.78 2.54 180)
+					(length 2.54)
+					(name "RI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 5.08 180)
+					(length 2.54)
+					(name "CO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 7.62 180)
+					(length 2.54)
+					(name "NRSTO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 10.16 180)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 12.7 180)
+					(length 2.54)
+					(name "VDD1_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 15.24 180)
+					(length 2.54)
+					(name "VDD2_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 17.78 180)
+					(length 2.54)
+					(name "VDD3_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 22.86 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -22.86 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "BM1373_2"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U11"
+				(at 2.54 21.336 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "BM1373"
+				(at 7.874 21.336 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "My_Library:BM1373"
+				(at 16.51 -33.02 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at -7.62 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor" "X"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BM1373_2_0_1"
+				(rectangle
+					(start -15.24 20.32)
+					(end 15.24 -20.32)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy 6.35 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 5.08) (xy 6.35 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 2.54) (xy 6.35 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BM1373_2_1_1"
+				(pin passive line
+					(at -17.78 17.78 0)
+					(length 2.54)
+					(name "VDD3_0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 15.24 0)
+					(length 2.54)
+					(name "VDD2_0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 12.7 0)
+					(length 2.54)
+					(name "VDD1_0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 10.16 0)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 7.62 0)
+					(length 2.54)
+					(name "NRSTI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 5.08 0)
+					(length 2.54)
+					(name "CI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -17.78 2.54 0)
+					(length 2.54)
+					(name "RO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 0 0)
+					(length 2.54)
+					(name "CLKI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -2.54 0)
+					(length 2.54)
+					(name "BI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -5.08 0)
+					(length 2.54)
+					(name "ROSC_SEL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -7.62 0)
+					(length 2.54)
+					(name "LITE_PAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -17.78 -10.16 0)
+					(length 2.54)
+					(name "INV_CLKO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -12.7 0)
+					(length 2.54)
+					(name "PLL_VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -15.24 0)
+					(length 2.54)
+					(name "VDDIO_08_0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -17.78 0)
+					(length 2.54)
+					(name "VDDIO_12_0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -17.78 180)
+					(length 2.54)
+					(name "VDDIO_12_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -15.24 180)
+					(length 2.54)
+					(name "VDDIO_08_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -12.7 180)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 17.78 -10.16 180)
+					(length 2.54)
+					(name "PIN_MODE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 17.78 -7.62 180)
+					(length 2.54)
+					(name "TEMP_P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 17.78 -5.08 180)
+					(length 2.54)
+					(name "TEMP_N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -2.54 180)
+					(length 2.54)
+					(name "BO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 0 180)
+					(length 2.54)
+					(name "CLKO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 17.78 2.54 180)
+					(length 2.54)
+					(name "RI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 5.08 180)
+					(length 2.54)
+					(name "CO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 7.62 180)
+					(length 2.54)
+					(name "NRSTO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 10.16 180)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 12.7 180)
+					(length 2.54)
+					(name "VDD1_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 15.24 180)
+					(length 2.54)
+					(name "VDD2_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 17.78 180)
+					(length 2.54)
+					(name "VDD3_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 22.86 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -22.86 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "BM1373_3"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U11"
+				(at 2.54 21.336 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "BM1373"
+				(at 7.874 21.336 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "My_Library:BM1373"
+				(at 16.51 -33.02 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at -7.62 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor" "X"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BM1373_3_0_1"
+				(rectangle
+					(start -15.24 20.32)
+					(end 15.24 -20.32)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy 6.35 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 5.08) (xy 6.35 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 2.54) (xy 6.35 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BM1373_3_1_1"
 				(pin passive line
 					(at -17.78 17.78 0)
 					(length 2.54)
@@ -1282,7 +2835,859 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "New_Library_Sym:TXU0304"
+		(symbol "New_Library:+0V8"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 3.81 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+0V8"
+				(at 0 3.81 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor" "-"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Protoflow_Source" "kicad"
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+0V8_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+0V8_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "+0V8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "New_Library:BM1373"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U11"
+				(at 2.54 21.336 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "BM1373"
+				(at 7.874 21.336 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "My_Library:BM1373"
+				(at 16.51 -33.02 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at -7.62 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor" "X"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BM1373_0_1"
+				(rectangle
+					(start -15.24 20.32)
+					(end 15.24 -20.32)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy 6.35 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 5.08) (xy 6.35 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 2.54) (xy 6.35 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BM1373_1_1"
+				(pin passive line
+					(at -17.78 17.78 0)
+					(length 2.54)
+					(name "VDD3_0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 15.24 0)
+					(length 2.54)
+					(name "VDD2_0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 12.7 0)
+					(length 2.54)
+					(name "VDD1_0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 10.16 0)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 7.62 0)
+					(length 2.54)
+					(name "NRSTI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 5.08 0)
+					(length 2.54)
+					(name "CI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -17.78 2.54 0)
+					(length 2.54)
+					(name "RO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 0 0)
+					(length 2.54)
+					(name "CLKI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -2.54 0)
+					(length 2.54)
+					(name "BI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -5.08 0)
+					(length 2.54)
+					(name "ROSC_SEL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -7.62 0)
+					(length 2.54)
+					(name "LITE_PAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -17.78 -10.16 0)
+					(length 2.54)
+					(name "INV_CLKO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -12.7 0)
+					(length 2.54)
+					(name "PLL_VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -15.24 0)
+					(length 2.54)
+					(name "VDDIO_08_0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -17.78 0)
+					(length 2.54)
+					(name "VDDIO_12_0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -17.78 180)
+					(length 2.54)
+					(name "VDDIO_12_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -15.24 180)
+					(length 2.54)
+					(name "VDDIO_08_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -12.7 180)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 17.78 -10.16 180)
+					(length 2.54)
+					(name "PIN_MODE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 17.78 -7.62 180)
+					(length 2.54)
+					(name "TEMP_P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 17.78 -5.08 180)
+					(length 2.54)
+					(name "TEMP_N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -2.54 180)
+					(length 2.54)
+					(name "BO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 0 180)
+					(length 2.54)
+					(name "CLKO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 17.78 2.54 180)
+					(length 2.54)
+					(name "RI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 5.08 180)
+					(length 2.54)
+					(name "CO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 7.62 180)
+					(length 2.54)
+					(name "NRSTO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 10.16 180)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 12.7 180)
+					(length 2.54)
+					(name "VDD1_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 15.24 180)
+					(length 2.54)
+					(name "VDD2_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 17.78 180)
+					(length 2.54)
+					(name "VDD3_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 22.86 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -22.86 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "New_Library:TXU0304PW"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1374,7 +3779,7 @@
 					)
 				)
 			)
-			(symbol "TXU0304_0_1"
+			(symbol "TXU0304PW_0_1"
 				(rectangle
 					(start -7.62 7.62)
 					(end 5.08 -10.16)
@@ -1387,7 +3792,7 @@
 					)
 				)
 			)
-			(symbol "TXU0304_1_1"
+			(symbol "TXU0304PW_1_1"
 				(pin power_in line
 					(at -10.16 5.08 0)
 					(length 2.54)
@@ -1814,140 +4219,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "mylib7:+0V8"
-			(power global)
-			(exclude_from_sim yes)
-			(in_bom no)
-			(on_board no)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U18"
-				(at 3.81 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+0V8"
-				(at 0 3.175 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Distributor" "-"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+0V8_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+0V8_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(hide yes)
-					(name "+0V8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3528,16 +5799,6 @@
 			(type default)
 		)
 		(uuid "1ff43484-24a2-4a3e-a21b-f4f020613a5d")
-	)
-	(wire
-		(pts
-			(xy 120.65 265.43) (xy 123.19 265.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21335347-57f0-44d2-ad3c-eef7a774dea9")
 	)
 	(wire
 		(pts
@@ -5191,6 +7452,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 38.1) (xy 38.1 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c8001d7-bc5c-4e3d-99d4-9ba98952cca4")
+	)
+	(wire
+		(pts
 			(xy 274.32 109.22) (xy 278.13 109.22)
 		)
 		(stroke
@@ -5591,6 +7862,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 265.43) (xy 123.19 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2b3ffba-7e70-4ffb-b233-f1cf710692f4")
+	)
+	(wire
+		(pts
 			(xy 121.92 276.86) (xy 121.92 275.59)
 		)
 		(stroke
@@ -5918,16 +8199,6 @@
 			(type default)
 		)
 		(uuid "b6bf6deb-a628-46f1-807b-d9becf544d41")
-	)
-	(wire
-		(pts
-			(xy 29.21 38.1) (xy 38.1 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7d33bfe-e6d7-4324-8972-ac3b35640a18")
 	)
 	(wire
 		(pts
@@ -7457,7 +9728,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0177a4ea-01fb-4df4-a60c-64d05ad494c8")
-		(property "Reference" "C122"
+		(property "Reference" "C130"
 			(at 341.63 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7531,7 +9802,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C122")
+					(reference "C130")
 					(unit 1)
 				)
 			)
@@ -7548,7 +9819,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "018736a7-2be7-4b70-8244-65b6ba2d2eb4")
-		(property "Reference" "R31"
+		(property "Reference" "R30"
 			(at 171.958 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7610,7 +9881,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "R31")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -7629,7 +9900,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "07389065-b6cb-4c30-b503-2f3fb5bf16d3")
-		(property "Reference" "#PWR0176"
+		(property "Reference" "#PWR0172"
 			(at 113.03 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -7689,7 +9960,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0176")
+					(reference "#PWR0172")
 					(unit 1)
 				)
 			)
@@ -7706,7 +9977,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "082f0cd8-a3a3-43ea-b18f-a47ce9747948")
-		(property "Reference" "C141"
+		(property "Reference" "C149"
 			(at 171.45 150.876 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7792,7 +10063,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C141")
+					(reference "C149")
 					(unit 1)
 				)
 			)
@@ -7809,7 +10080,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0913db3f-fd4c-4421-ba3f-aa5d2478ee16")
-		(property "Reference" "C127"
+		(property "Reference" "C135"
 			(at 101.092 109.728 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7831,7 +10102,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 104.14 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -7895,7 +10166,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C127")
+					(reference "C135")
 					(unit 1)
 				)
 			)
@@ -7913,7 +10184,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0cd55607-3070-477c-b578-f09f18bdfed6")
-		(property "Reference" "#PWR0124"
+		(property "Reference" "#PWR0126"
 			(at 34.29 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -7974,7 +10245,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0124")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -7992,7 +10263,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0f392223-0dc6-4e8e-ba37-fa12d959b15b")
-		(property "Reference" "#PWR0128"
+		(property "Reference" "#PWR0131"
 			(at 62.23 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8053,7 +10324,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0128")
+					(reference "#PWR0131")
 					(unit 1)
 				)
 			)
@@ -8070,7 +10341,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f7a9d19-197d-4922-b7a5-f9ea9bff5b21")
-		(property "Reference" "#PWR0174"
+		(property "Reference" "#PWR0170"
 			(at 113.03 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -8131,7 +10402,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0174")
+					(reference "#PWR0170")
 					(unit 1)
 				)
 			)
@@ -8148,7 +10419,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f999c5b-bff5-42af-a35b-fcb96c81a3ad")
-		(property "Reference" "C155"
+		(property "Reference" "C163"
 			(at 215.9 211.836 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8234,7 +10505,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C155")
+					(reference "C163")
 					(unit 1)
 				)
 			)
@@ -8251,7 +10522,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0feac770-1a84-4f36-b998-9e1e881b80ed")
-		(property "Reference" "#PWR0180"
+		(property "Reference" "#PWR0176"
 			(at 124.46 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -8311,7 +10582,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0180")
+					(reference "#PWR0176")
 					(unit 1)
 				)
 			)
@@ -8330,7 +10601,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "127ea781-ff7d-4baf-b1a8-40fba0876a1b")
-		(property "Reference" "#PWR0159"
+		(property "Reference" "#PWR0158"
 			(at 250.19 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -8390,7 +10661,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0159")
+					(reference "#PWR0158")
 					(unit 1)
 				)
 			)
@@ -8486,7 +10757,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "17011a4d-0061-4663-a102-40082461b641")
-		(property "Reference" "C136"
+		(property "Reference" "C144"
 			(at 96.012 150.622 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8572,7 +10843,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C136")
+					(reference "C144")
 					(unit 1)
 				)
 			)
@@ -8589,7 +10860,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "196f203f-f582-4d53-82f9-2481aecbe85a")
-		(property "Reference" "R40"
+		(property "Reference" "R35"
 			(at 199.39 198.374 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8651,7 +10922,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "R40")
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -8668,7 +10939,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bd4fa5f-f229-4054-ace8-dbac757bfda2")
-		(property "Reference" "C129"
+		(property "Reference" "C137"
 			(at 156.718 110.236 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8690,7 +10961,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 160.02 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -8754,7 +11025,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C129")
+					(reference "C137")
 					(unit 1)
 				)
 			)
@@ -8771,7 +11042,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bf43565-dc5a-4cb2-86fb-d0e94307f560")
-		(property "Reference" "C152"
+		(property "Reference" "C160"
 			(at 108.204 211.836 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8857,7 +11128,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C152")
+					(reference "C160")
 					(unit 1)
 				)
 			)
@@ -8874,7 +11145,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1dee89da-39ef-4fa1-8388-e4415bc3ec96")
-		(property "Reference" "R38"
+		(property "Reference" "R34"
 			(at 173.228 197.866 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8936,7 +11207,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "R38")
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -8954,7 +11225,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e77ff0b-d50e-41ac-8212-68d3485193b1")
-		(property "Reference" "#PWR0153"
+		(property "Reference" "#PWR0152"
 			(at 97.79 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -9014,7 +11285,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0153")
+					(reference "#PWR0152")
 					(unit 1)
 				)
 			)
@@ -9033,7 +11304,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "218b8697-6e1a-4717-8631-901cbe29e170")
-		(property "Reference" "#PWR0156"
+		(property "Reference" "#PWR0155"
 			(at 285.75 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -9093,7 +11364,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0156")
+					(reference "#PWR0155")
 					(unit 1)
 				)
 			)
@@ -9110,7 +11381,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "21a05317-0418-484b-b8b6-1852474b704c")
-		(property "Reference" "C108"
+		(property "Reference" "C113"
 			(at 180.34 35.814 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9132,7 +11403,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 180.34 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -9196,190 +11467,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C108")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "BM1373_1")
-		(lib_id "MY_Library:BM1373")
-		(at 250.19 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "21af4c4c-b0a5-463d-bd29-a428fbc86545")
-		(property "Reference" "U12"
-			(at 252.73 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BM1373"
-			(at 252.73 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "My_Library:BM1373"
-			(at 266.7 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 242.57 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 250.19 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" "X"
-			(at 250.19 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "12"
-			(uuid "ebf1fd12-3a5d-4e29-a957-a26931f865d3")
-		)
-		(pin "2"
-			(uuid "33908363-5f16-4464-994c-9e255a75e947")
-		)
-		(pin "7"
-			(uuid "e384a1c3-e511-4492-a112-967c716605fa")
-		)
-		(pin "3"
-			(uuid "508146fe-5619-4da3-a55c-df4eade3a59b")
-		)
-		(pin "22"
-			(uuid "d49e49e7-db5c-4972-ab7f-70f0aeded558")
-		)
-		(pin "1"
-			(uuid "a55efed8-5375-4f29-9853-2e9012a14bd8")
-		)
-		(pin "5"
-			(uuid "f0218929-6b9d-42e8-ace2-74345874ce37")
-		)
-		(pin "17"
-			(uuid "66569a7f-2a32-49eb-a7d1-d8209ff88b4a")
-		)
-		(pin "21"
-			(uuid "6f70cf41-5364-458a-8d43-d4426c183b40")
-		)
-		(pin "4"
-			(uuid "0e6a42c5-43cf-4e80-83cf-c5795c7d2a0e")
-		)
-		(pin "9"
-			(uuid "efade993-edb3-4cad-b58c-735404c328c7")
-		)
-		(pin "6"
-			(uuid "c8bf7dac-5991-4c04-a3ff-6a2df5c4651b")
-		)
-		(pin "10"
-			(uuid "69b45612-ce1d-4f39-92e0-24918a07535c")
-		)
-		(pin "11"
-			(uuid "09caf8a6-a8a0-4f2c-89b1-3c7eb029bb44")
-		)
-		(pin "8"
-			(uuid "dcac8fa4-04b4-429e-bea4-84566ca539a8")
-		)
-		(pin "13"
-			(uuid "7ecf8bb6-0670-410e-83ae-cd4c0850130f")
-		)
-		(pin "14"
-			(uuid "994a69ad-0ddd-49f5-b50f-2d21b608a274")
-		)
-		(pin "15"
-			(uuid "18f0c57f-3265-42e9-9788-004efd04ab4c")
-		)
-		(pin "16"
-			(uuid "fc98c000-eae8-47d9-b19b-6525da8d6f20")
-		)
-		(pin "18"
-			(uuid "ed973246-df7a-4336-a186-0ca4071bbf7a")
-		)
-		(pin "19"
-			(uuid "fc9f95f1-d912-4c71-9369-7edb826c9869")
-		)
-		(pin "20"
-			(uuid "b9f1ce72-c2f8-4ecd-9a66-e2220d34a65f")
-		)
-		(pin "25"
-			(uuid "b679a01f-62eb-4b18-ba03-eedc75250b5c")
-		)
-		(pin "23"
-			(uuid "536b45e5-1663-458d-a383-a5d2bb09bc5a")
-		)
-		(pin "26"
-			(uuid "865bdac8-86b7-479b-bd8a-de045198dee5")
-		)
-		(pin "27"
-			(uuid "02f1cd3a-a587-4f76-8992-c376c27c983d")
-		)
-		(pin "28"
-			(uuid "5c990cb7-56cf-4448-a43d-1583ffeb4ef4")
-		)
-		(pin "24"
-			(uuid "564b0766-10ec-402b-8467-cd92bb6cba28")
-		)
-		(pin "30"
-			(uuid "21479139-f8b3-4cb8-b7b6-df3b4525cf1f")
-		)
-		(pin "31"
-			(uuid "5cc428f3-e1cd-40ee-a2fd-d8e226644a50")
-		)
-		(pin "29"
-			(uuid "ddeebb8d-a0a4-4ff3-bb24-1606f942e47a")
-		)
-		(pin "32"
-			(uuid "827b2101-10fe-4dc6-8aad-8fde8bd17e4e")
-		)
-		(instances
-			(project "BitRex"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "U12")
+					(reference "C113")
 					(unit 1)
 				)
 			)
@@ -9475,7 +11563,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "254e282b-48fb-4d44-9d0a-f7e6f7dc28fd")
-		(property "Reference" "R42"
+		(property "Reference" "R36"
 			(at 206.248 198.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9537,7 +11625,156 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "R42")
+					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "New_Library:TXU0304PW")
+		(at 149.86 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2b016ac1-95b9-46ee-9532-76440d0baa99")
+		(property "Reference" "U15"
+			(at 148.59 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TXU0304PW"
+			(at 148.59 231.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+			(at 139.7 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 139.7 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "D"
+			(at 149.86 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TXU0304PWR"
+			(at 149.86 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderNr" "296-TXU0304PWRCT-ND"
+			(at 149.86 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "8c6404be-08fe-469c-adb4-90f728cb108d")
+		)
+		(pin "11"
+			(uuid "cc21d069-67d6-4a35-9663-52320bcf7676")
+		)
+		(pin "12"
+			(uuid "35632205-a436-4884-a4f9-21b02330359a")
+		)
+		(pin "1"
+			(uuid "46a0055c-513e-4ab0-b8e2-ad8932d807f8")
+		)
+		(pin "7"
+			(uuid "4cca22c6-35bc-4588-bac0-70ddc748ae83")
+		)
+		(pin "6"
+			(uuid "4b403c53-2d2e-4355-b43f-ba4d9ddd31a7")
+		)
+		(pin "4"
+			(uuid "55423c9f-9dc7-4406-831c-7c84626b3546")
+		)
+		(pin "2"
+			(uuid "2fe1bf58-7f80-4d11-82a8-368d1b9a0066")
+		)
+		(pin "5"
+			(uuid "452ac33f-509d-4d9c-9a15-2f8c1736c448")
+		)
+		(pin "9"
+			(uuid "f57bdbe6-1ffa-4c02-8dbd-40dc348174c6")
+		)
+		(pin "13"
+			(uuid "bf3142fa-8c14-4810-8a7c-0a7231744ee5")
+		)
+		(pin "3"
+			(uuid "7dd3898f-3144-4d11-a355-ef423fa0ee8c")
+		)
+		(pin "10"
+			(uuid "84422c56-9d5d-482b-afc5-677827344216")
+		)
+		(pin "14"
+			(uuid "a6f0458f-8930-4048-bd2a-5f34faea32b6")
+		)
+		(instances
+			(project "BitRex"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
+					(reference "U15")
 					(unit 1)
 				)
 			)
@@ -9554,7 +11791,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2bffaa0d-5ce9-423d-bd5a-158fb85ae499")
-		(property "Reference" "C131"
+		(property "Reference" "C139"
 			(at 215.646 109.474 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9576,7 +11813,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 218.44 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -9640,7 +11877,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C131")
+					(reference "C139")
 					(unit 1)
 				)
 			)
@@ -9658,7 +11895,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2c60bcb3-189a-4417-8e78-666f9148342b")
-		(property "Reference" "#PWR0125"
+		(property "Reference" "#PWR0127"
 			(at 34.29 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -9719,7 +11956,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0125")
+					(reference "#PWR0127")
 					(unit 1)
 				)
 			)
@@ -9736,7 +11973,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "31829e2d-454d-4bdf-9f1f-451fd55d85ce")
-		(property "Reference" "C107"
+		(property "Reference" "C112"
 			(at 169.672 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9758,7 +11995,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 170.18 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -9822,7 +12059,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C107")
+					(reference "C112")
 					(unit 1)
 				)
 			)
@@ -9840,7 +12077,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "36882ffb-c7fa-42c6-b36f-6c54400631ca")
-		(property "Reference" "#PWR0155"
+		(property "Reference" "#PWR0154"
 			(at 213.36 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -9900,7 +12137,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0155")
+					(reference "#PWR0154")
 					(unit 1)
 				)
 			)
@@ -9917,7 +12154,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "37307551-eb92-4735-ac22-b6d80d248474")
-		(property "Reference" "C148"
+		(property "Reference" "C156"
 			(at 276.352 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10003,7 +12240,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C148")
+					(reference "C156")
 					(unit 1)
 				)
 			)
@@ -10098,7 +12335,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "399d3170-a3a5-4559-9072-30aa45aff0e5")
-		(property "Reference" "C134"
+		(property "Reference" "C142"
 			(at 284.734 109.728 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10120,7 +12357,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 281.94 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -10184,7 +12421,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C134")
+					(reference "C142")
 					(unit 1)
 				)
 			)
@@ -10201,7 +12438,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3aaeb623-0815-4e05-9822-ee56970c2274")
-		(property "Reference" "C110"
+		(property "Reference" "C115"
 			(at 215.9 35.814 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10223,7 +12460,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 215.9 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10287,190 +12524,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C110")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "BM1373_1")
-		(lib_id "MY_Library:BM1373")
-		(at 135.89 182.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4399f097-6d96-49ee-b6fa-cbbab249d8e6")
-		(property "Reference" "U13"
-			(at 138.43 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BM1373"
-			(at 138.43 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "My_Library:BM1373"
-			(at 152.4 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 128.27 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 135.89 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" "X"
-			(at 135.89 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "12"
-			(uuid "a70aa557-fe71-4b82-a925-b24e39699848")
-		)
-		(pin "2"
-			(uuid "49fea51c-a309-459d-bd96-6004341d734b")
-		)
-		(pin "7"
-			(uuid "07d03083-0bcc-4dac-b804-cb8b7b19b95f")
-		)
-		(pin "3"
-			(uuid "aa02f55a-983f-4f52-abe6-91e7ce6aacb4")
-		)
-		(pin "22"
-			(uuid "80dce3e5-0907-4849-a0bb-50848d34febb")
-		)
-		(pin "1"
-			(uuid "b2f51f2b-4af0-453d-aeee-5a0882df2d2f")
-		)
-		(pin "5"
-			(uuid "ef9e47cb-3565-4d7d-a07e-7e717aebe04a")
-		)
-		(pin "17"
-			(uuid "c5d628f0-c833-4582-92bc-8453cd739600")
-		)
-		(pin "21"
-			(uuid "71526d4a-2616-4643-906a-13e37d477c3b")
-		)
-		(pin "4"
-			(uuid "00e8988b-d196-4278-af11-57daf7c866a0")
-		)
-		(pin "9"
-			(uuid "0354ec04-f749-4a59-9f07-c36b1c058925")
-		)
-		(pin "6"
-			(uuid "4e76fb77-e63d-4c95-9ac4-784fdb9c2e1b")
-		)
-		(pin "10"
-			(uuid "b32eb21f-4e86-44a6-958f-7f3819d3bac6")
-		)
-		(pin "11"
-			(uuid "1e1e348b-09fd-4c87-ab66-b3182e149463")
-		)
-		(pin "8"
-			(uuid "b91323ab-9069-4549-b6f0-1bdf260d4e6a")
-		)
-		(pin "13"
-			(uuid "d2e97274-57a1-4072-a95b-fbff779a80fb")
-		)
-		(pin "14"
-			(uuid "e7554dac-8fc1-4316-a760-0700c4283a9f")
-		)
-		(pin "15"
-			(uuid "cb743ffd-9516-4d15-a23b-1fdc80b7a9cb")
-		)
-		(pin "16"
-			(uuid "b77db367-bd25-4658-b2b8-b8433eb37f53")
-		)
-		(pin "18"
-			(uuid "75da18bb-c633-4458-a1ac-7d884a9508d7")
-		)
-		(pin "19"
-			(uuid "4af4cc79-4d80-4818-9650-2904ee8dabe5")
-		)
-		(pin "20"
-			(uuid "0955d071-87d7-4d72-9ec2-affaef5c8e20")
-		)
-		(pin "25"
-			(uuid "9d1e66b7-49c5-41f6-940d-c524ec158746")
-		)
-		(pin "23"
-			(uuid "fc99758b-2280-448e-af8e-8f1cc14d6883")
-		)
-		(pin "26"
-			(uuid "a02dbdb9-2fe2-47a1-9ecb-1b351371de80")
-		)
-		(pin "27"
-			(uuid "b3e1b5b8-b1ce-420c-9f25-c8166dccdadf")
-		)
-		(pin "28"
-			(uuid "431231f4-bdc9-4336-aba9-fca98270befc")
-		)
-		(pin "24"
-			(uuid "f1fb90bd-82b8-4fb0-a314-e8f7b699c08e")
-		)
-		(pin "30"
-			(uuid "365206ec-7562-426d-9750-7b26580794bf")
-		)
-		(pin "31"
-			(uuid "19132d54-bb7f-4146-9c91-3d2eb8aab47b")
-		)
-		(pin "29"
-			(uuid "425f9cba-ef07-463c-9f03-14ca0661ab29")
-		)
-		(pin "32"
-			(uuid "31362509-da0a-4dd1-a5b5-d76046c1f3ab")
-		)
-		(instances
-			(project "BitRex"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "U13")
+					(reference "C115")
 					(unit 1)
 				)
 			)
@@ -10488,7 +12542,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "469dda5f-6ebf-4309-925b-a133c7efd576")
-		(property "Reference" "#PWR0151"
+		(property "Reference" "#PWR0150"
 			(at 222.25 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -10548,7 +12602,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0151")
+					(reference "#PWR0150")
 					(unit 1)
 				)
 			)
@@ -10565,7 +12619,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4743d13d-d4a6-46fd-b1c4-14b876b09217")
-		(property "Reference" "C117"
+		(property "Reference" "C122"
 			(at 327.914 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10640,7 +12694,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C117")
+					(reference "C122")
 					(unit 1)
 				)
 			)
@@ -10657,7 +12711,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4907ebc9-0dfe-4dc2-a81d-4598e3899215")
-		(property "Reference" "#PWR0139"
+		(property "Reference" "#PWR0141"
 			(at 173.99 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -10717,7 +12771,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0139")
+					(reference "#PWR0141")
 					(unit 1)
 				)
 			)
@@ -10734,7 +12788,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4bd34472-4887-4ff1-a9d2-3361384c6243")
-		(property "Reference" "C139"
+		(property "Reference" "C147"
 			(at 149.606 150.368 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10820,190 +12874,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C139")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "BM1373_1")
-		(lib_id "MY_Library:BM1373")
-		(at 135.89 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4d8b094a-db2c-45a7-99e2-02861fbe462a")
-		(property "Reference" "U11"
-			(at 138.43 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BM1373"
-			(at 138.43 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "My_Library:BM1373"
-			(at 152.4 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 128.27 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 135.89 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" "X"
-			(at 135.89 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "12"
-			(uuid "fe6992d5-b2b7-4e0e-8e6c-1d5481f31371")
-		)
-		(pin "2"
-			(uuid "6bc00410-11b1-441b-a5dc-e3da3addac16")
-		)
-		(pin "7"
-			(uuid "f5cbd694-1538-47bb-9340-5667dd9a5585")
-		)
-		(pin "3"
-			(uuid "1f278853-2083-4821-9592-c1836d35e948")
-		)
-		(pin "22"
-			(uuid "31b31496-3d19-49fc-9fc3-28a5c7149865")
-		)
-		(pin "1"
-			(uuid "9256a7d5-dd6e-42a1-b8d2-230f72d3ca12")
-		)
-		(pin "5"
-			(uuid "59c2151d-45fb-40f3-8cc4-247ce288655b")
-		)
-		(pin "17"
-			(uuid "bd26c76e-b8f9-4f13-be1c-c730f2a5ce68")
-		)
-		(pin "21"
-			(uuid "15a167fc-5875-44a6-bd96-8e83dab76db5")
-		)
-		(pin "4"
-			(uuid "2b2aab4e-b51c-42cb-a6ce-7edea64bc795")
-		)
-		(pin "9"
-			(uuid "33c51989-8f58-4729-9a55-dbf4ebaca2d5")
-		)
-		(pin "6"
-			(uuid "b3c5d792-2465-402f-aa3d-f04b6d17cd49")
-		)
-		(pin "10"
-			(uuid "3ac05ec3-2fe7-4b8d-81fc-f08203d56fd5")
-		)
-		(pin "11"
-			(uuid "2656f703-a4d5-4e37-b306-94f5d2b433fa")
-		)
-		(pin "8"
-			(uuid "e73e9d39-8c77-40b9-a5a9-1390190b11f5")
-		)
-		(pin "13"
-			(uuid "57b76b33-2e1d-4733-b426-cc102891f4f4")
-		)
-		(pin "14"
-			(uuid "0a24ef45-253e-4260-b111-62a3cdaae31a")
-		)
-		(pin "15"
-			(uuid "82373761-c032-48d5-abfa-76744effff32")
-		)
-		(pin "16"
-			(uuid "225e9b60-d786-480f-8626-076e840673a1")
-		)
-		(pin "18"
-			(uuid "69e7332b-59d4-4313-b31c-68e34771a4d6")
-		)
-		(pin "19"
-			(uuid "8d28f5b8-ec92-4a0b-beff-fcbe5db397fb")
-		)
-		(pin "20"
-			(uuid "7b57535e-1a7e-4968-92de-4113479b4490")
-		)
-		(pin "25"
-			(uuid "2ed29a63-d0e6-4461-a068-56323426a4a2")
-		)
-		(pin "23"
-			(uuid "972833ad-558a-47a5-bd00-18323db72b0b")
-		)
-		(pin "26"
-			(uuid "88767e9d-036e-4261-8d16-42ef0a6bc0ad")
-		)
-		(pin "27"
-			(uuid "98373ee7-db19-4f43-962c-e9e6d49daad0")
-		)
-		(pin "28"
-			(uuid "17b17918-89e7-415e-9700-f69953f8f4ff")
-		)
-		(pin "24"
-			(uuid "4fb0ffe5-9885-4359-8ed8-3b502acde361")
-		)
-		(pin "30"
-			(uuid "221dbbbe-5f04-461e-b2b8-7ed9dadcd4da")
-		)
-		(pin "31"
-			(uuid "e293f41a-6a4c-45c3-a073-2f634b3dc8f1")
-		)
-		(pin "29"
-			(uuid "0cf2a5b2-8bf5-4fc0-9e24-d88405f198fd")
-		)
-		(pin "32"
-			(uuid "34c9a22c-470d-44c2-a9fc-495c48c1b34b")
-		)
-		(instances
-			(project "BitRex"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "U11")
+					(reference "C147")
 					(unit 1)
 				)
 			)
@@ -11020,7 +12891,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "50e2334e-6e33-4f13-83b5-0d86d2f7cbab")
-		(property "Reference" "C133"
+		(property "Reference" "C141"
 			(at 271.272 109.728 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11042,7 +12913,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 274.32 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -11106,7 +12977,190 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C133")
+					(reference "C141")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "New_Library:BM1373")
+		(at 250.19 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "56c705cf-3080-4098-be0a-5024803fd33f")
+		(property "Reference" "U14"
+			(at 252.3333 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BM1373"
+			(at 252.3333 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "My_Library:BM1373"
+			(at 266.7 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 242.57 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 250.19 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "X"
+			(at 250.19 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "10"
+			(uuid "01a3becb-3280-4d3c-b66b-374184f07d6c")
+		)
+		(pin "6"
+			(uuid "41f9266c-a215-44ea-89d5-6171e45dbe6d")
+		)
+		(pin "13"
+			(uuid "59d3fe6d-5bd3-4cbe-8353-c2366c74ad62")
+		)
+		(pin "16"
+			(uuid "4bed48dc-51fc-4369-8307-eb39ed432089")
+		)
+		(pin "20"
+			(uuid "974903a1-d267-4ced-b709-0f73aeddc6cb")
+		)
+		(pin "1"
+			(uuid "bb249bb8-d0a7-48be-9a15-481fe4c98490")
+		)
+		(pin "2"
+			(uuid "d078d90b-1605-40fc-8daa-f751d8c8b364")
+		)
+		(pin "27"
+			(uuid "095114dd-f92a-4881-9562-ecadab4a863c")
+		)
+		(pin "22"
+			(uuid "fa7ccbd4-5e37-4dd3-a3bf-93b2b71f9c0e")
+		)
+		(pin "30"
+			(uuid "c0a02a75-d36c-421a-94a0-56ff21d52b5d")
+		)
+		(pin "32"
+			(uuid "ad7e37a5-f8e5-411b-959e-0081cc43388c")
+		)
+		(pin "9"
+			(uuid "546942e3-f639-4b56-806a-578dffae2bd1")
+		)
+		(pin "8"
+			(uuid "9ab263bd-bbe7-4a1b-90a2-9aaefa7b1bd4")
+		)
+		(pin "3"
+			(uuid "73b4c556-e081-487e-b90b-496b75ec4670")
+		)
+		(pin "11"
+			(uuid "976d1e38-d0f2-4799-8549-e9112f431900")
+		)
+		(pin "7"
+			(uuid "c6d448fc-0d57-4b55-95a1-bc2abd87980c")
+		)
+		(pin "14"
+			(uuid "c496e1d1-3a65-408b-aef8-204cb515edae")
+		)
+		(pin "15"
+			(uuid "e4d134c6-679e-4072-a9ea-a86cda68e679")
+		)
+		(pin "26"
+			(uuid "dd474873-61f2-4c63-b7c3-810e29f3c306")
+		)
+		(pin "17"
+			(uuid "5a1a7937-b171-4028-a3bc-53bdcdacd313")
+		)
+		(pin "4"
+			(uuid "a6c3e508-563f-4742-8f1f-e69cfd2b19c8")
+		)
+		(pin "5"
+			(uuid "74ebc8ef-836a-48a1-b5f3-7a480996d7ef")
+		)
+		(pin "12"
+			(uuid "b50f25c2-fd66-4eea-804f-be36362a0184")
+		)
+		(pin "23"
+			(uuid "f68c17d9-0f13-4424-81a7-ffafa71f81ed")
+		)
+		(pin "18"
+			(uuid "b013b64e-cab8-49e0-8a6a-7630df204497")
+		)
+		(pin "19"
+			(uuid "1f5f6e19-e244-4452-b76c-77b59ee8f954")
+		)
+		(pin "21"
+			(uuid "838a637b-204f-45b0-ae7a-098e9c6d11f8")
+		)
+		(pin "24"
+			(uuid "9b775cae-2a4a-4b1d-859c-1cd1f66cb8c3")
+		)
+		(pin "25"
+			(uuid "5c126d96-8ce1-42b7-8114-f46b6adf29ac")
+		)
+		(pin "28"
+			(uuid "539e9ce1-3821-480d-a2d2-9baf457c90a2")
+		)
+		(pin "29"
+			(uuid "6da12833-fc3c-4b14-8a88-eceece8e4e6f")
+		)
+		(pin "31"
+			(uuid "54c502c0-10fd-4b38-9bb5-5388755153a6")
+		)
+		(instances
+			(project "BitRex"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
+					(reference "U14")
 					(unit 1)
 				)
 			)
@@ -11123,7 +13177,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57c5613c-e145-493a-86a0-2bdcfc418bc5")
-		(property "Reference" "R33"
+		(property "Reference" "R31"
 			(at 200.914 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11185,7 +13239,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "R33")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -11203,7 +13257,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "58c6b706-2d32-4a89-8463-dafce4a4ff59")
-		(property "Reference" "#PWR0152"
+		(property "Reference" "#PWR0151"
 			(at 278.13 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -11263,7 +13317,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0152")
+					(reference "#PWR0151")
 					(unit 1)
 				)
 			)
@@ -11280,7 +13334,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a058862-53cd-4bfd-91a6-0ae67a65e2c6")
-		(property "Reference" "C142"
+		(property "Reference" "C150"
 			(at 182.118 150.876 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11366,7 +13420,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C142")
+					(reference "C150")
 					(unit 1)
 				)
 			)
@@ -11384,7 +13438,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5abff98c-f47e-47d6-be5b-9d708261d52a")
-		(property "Reference" "#PWR0175"
+		(property "Reference" "#PWR0171"
 			(at 119.38 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -11444,7 +13498,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0175")
+					(reference "#PWR0171")
 					(unit 1)
 				)
 			)
@@ -11461,7 +13515,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ee83eef-f42b-4495-99af-c15d818f56d4")
-		(property "Reference" "C113"
+		(property "Reference" "C118"
 			(at 259.334 36.322 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11483,7 +13537,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 261.62 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -11547,7 +13601,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C113")
+					(reference "C118")
 					(unit 1)
 				)
 			)
@@ -11564,7 +13618,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f5ac805-45ed-4ce6-9c11-f94f45ed7d8d")
-		(property "Reference" "C160"
+		(property "Reference" "C168"
 			(at 123.19 247.904 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11650,7 +13704,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C160")
+					(reference "C168")
 					(unit 1)
 				)
 			)
@@ -11668,7 +13722,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "634f32f7-0d84-47e1-86be-4601dc9fac26")
-		(property "Reference" "#PWR0135"
+		(property "Reference" "#PWR0138"
 			(at 91.44 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -11729,7 +13783,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0135")
+					(reference "#PWR0138")
 					(unit 1)
 				)
 			)
@@ -11824,7 +13878,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "67158a7f-e728-4257-9bd6-38ebe2d2fa16")
-		(property "Reference" "C118"
+		(property "Reference" "C123"
 			(at 341.63 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11898,7 +13952,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C118")
+					(reference "C123")
 					(unit 1)
 				)
 			)
@@ -11917,7 +13971,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "686a017f-7693-47f6-a498-4ff7e53ee581")
-		(property "Reference" "#PWR0132"
+		(property "Reference" "#PWR0135"
 			(at 384.81 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -11977,7 +14031,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0132")
+					(reference "#PWR0135")
 					(unit 1)
 				)
 			)
@@ -11994,7 +14048,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a331258-2517-4f9e-903f-55b9a1ac11ac")
-		(property "Reference" "C120"
+		(property "Reference" "C128"
 			(at 40.132 72.136 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12080,7 +14134,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C120")
+					(reference "C128")
 					(unit 1)
 				)
 			)
@@ -12098,7 +14152,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ec9bd37-f8e6-4117-a261-7d49b31c40eb")
-		(property "Reference" "#PWR0137"
+		(property "Reference" "#PWR0139"
 			(at 97.79 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -12158,7 +14212,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0137")
+					(reference "#PWR0139")
 					(unit 1)
 				)
 			)
@@ -12175,7 +14229,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6fa3b5ca-1cdc-4350-a60d-cec5ba7b2e37")
-		(property "Reference" "C100"
+		(property "Reference" "C127"
 			(at 394.97 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12249,7 +14303,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C100")
+					(reference "C127")
 					(unit 1)
 				)
 			)
@@ -12266,7 +14320,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6fd5d920-568b-44dd-8fc1-94ca39689307")
-		(property "Reference" "C153"
+		(property "Reference" "C161"
 			(at 156.464 211.836 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12352,7 +14406,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C153")
+					(reference "C161")
 					(unit 1)
 				)
 			)
@@ -12447,7 +14501,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7817284b-c294-45b2-b319-e45b095e7fcd")
-		(property "Reference" "C150"
+		(property "Reference" "C158"
 			(at 299.974 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12533,7 +14587,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C150")
+					(reference "C158")
 					(unit 1)
 				)
 			)
@@ -12550,7 +14604,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a5fd50a-ce83-4da9-948b-7cd87536f27a")
-		(property "Reference" "C145"
+		(property "Reference" "C153"
 			(at 226.06 150.114 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12636,7 +14690,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C145")
+					(reference "C153")
 					(unit 1)
 				)
 			)
@@ -12655,7 +14709,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7b9e5e5c-5448-4271-9891-1b26ad4dabc5")
-		(property "Reference" "#PWR0126"
+		(property "Reference" "#PWR0130"
 			(at 383.54 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -12715,7 +14769,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0126")
+					(reference "#PWR0130")
 					(unit 1)
 				)
 			)
@@ -12733,7 +14787,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7db6d475-eddc-4026-900f-8938e3b030f6")
-		(property "Reference" "#PWR0134"
+		(property "Reference" "#PWR0137"
 			(at 86.36 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -12794,7 +14848,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0134")
+					(reference "#PWR0137")
 					(unit 1)
 				)
 			)
@@ -12812,7 +14866,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7fc56f36-3547-497c-a931-a1296ab1bb2f")
-		(property "Reference" "#PWR0123"
+		(property "Reference" "#PWR0125"
 			(at 34.29 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -12873,7 +14927,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0123")
+					(reference "#PWR0125")
 					(unit 1)
 				)
 			)
@@ -12891,7 +14945,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "800b9f6e-c357-4745-8af9-d6ca89ff7a51")
-		(property "Reference" "#PWR0141"
+		(property "Reference" "#PWR0142"
 			(at 203.2 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -12951,7 +15005,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0141")
+					(reference "#PWR0142")
 					(unit 1)
 				)
 			)
@@ -12968,7 +15022,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "807a8654-1be9-4e15-aab1-af28b3457886")
-		(property "Reference" "C105"
+		(property "Reference" "C110"
 			(at 145.796 35.052 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12990,7 +15044,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 147.32 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -13054,7 +15108,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C105")
+					(reference "C110")
 					(unit 1)
 				)
 			)
@@ -13071,7 +15125,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "809684a6-0ee1-4528-b17f-6732b4ebfc59")
-		(property "Reference" "C123"
+		(property "Reference" "C131"
 			(at 353.06 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13145,7 +15199,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C123")
+					(reference "C131")
 					(unit 1)
 				)
 			)
@@ -13164,7 +15218,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80ad687a-f7b9-4dde-9afc-7fe2c0665ba1")
-		(property "Reference" "#PWR0177"
+		(property "Reference" "#PWR0173"
 			(at 119.38 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -13224,7 +15278,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0177")
+					(reference "#PWR0173")
 					(unit 1)
 				)
 			)
@@ -13241,7 +15295,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81c76914-dd57-45d5-a891-650329468088")
-		(property "Reference" "#PWR0133"
+		(property "Reference" "#PWR0136"
 			(at 289.56 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -13301,7 +15355,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0133")
+					(reference "#PWR0136")
 					(unit 1)
 				)
 			)
@@ -13319,7 +15373,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83992862-eb30-48f4-9e3d-5826851ea979")
-		(property "Reference" "#PWR0179"
+		(property "Reference" "#PWR0175"
 			(at 160.02 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -13379,7 +15433,191 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0179")
+					(reference "#PWR0175")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "BM1373_2")
+		(lib_id "New_Library:BM1373")
+		(at 250.19 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "853ac77f-868d-4d94-a2b3-6effb9ae2d7a")
+		(property "Reference" "U12"
+			(at 252.3333 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BM1373"
+			(at 252.3333 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "My_Library:BM1373"
+			(at 266.7 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 242.57 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 250.19 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "X"
+			(at 250.19 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "e8ef0211-5089-4071-864d-bfbc304b0c04")
+		)
+		(pin "18"
+			(uuid "170537b9-5756-420b-bb25-1878c46ffd1c")
+		)
+		(pin "11"
+			(uuid "ba73aed0-210d-42e7-9f8a-ad546a8c6c23")
+		)
+		(pin "25"
+			(uuid "c4de4c88-0620-43f8-a57b-d1c3fc2f47d7")
+		)
+		(pin "3"
+			(uuid "234f8d18-6914-44bd-9524-7bcfb3ddbaca")
+		)
+		(pin "14"
+			(uuid "88f124ac-fea2-4df4-a8e1-78190098c371")
+		)
+		(pin "15"
+			(uuid "613a62db-2efd-48f4-b083-56d1f3c0b4ae")
+		)
+		(pin "24"
+			(uuid "33ffa269-d885-4f30-a715-4dfcbe069dae")
+		)
+		(pin "1"
+			(uuid "ba4c9314-29c8-4d23-b9c7-1ba4ab4b4ace")
+		)
+		(pin "22"
+			(uuid "ae738ad5-41c5-4312-8ee0-3f664e67eefd")
+		)
+		(pin "2"
+			(uuid "345e28be-7ddb-45e1-bcdc-a91d3a69e5b8")
+		)
+		(pin "13"
+			(uuid "9d117f6b-a7ef-48a9-9e57-8e9ab25c266d")
+		)
+		(pin "8"
+			(uuid "b35790a3-3bde-4a75-b6cf-c55ad4126d4d")
+		)
+		(pin "16"
+			(uuid "33775c40-7d99-4094-8252-38c388bd993c")
+		)
+		(pin "27"
+			(uuid "65008c97-ab79-420b-a9dc-8518c8179db2")
+		)
+		(pin "6"
+			(uuid "a19d96dd-a6ea-4af0-9344-a062a8639fd7")
+		)
+		(pin "9"
+			(uuid "db02e671-701f-4c15-b92d-1bab4c897112")
+		)
+		(pin "7"
+			(uuid "29c6cc52-7cfd-485d-b84b-561f0fd9b849")
+		)
+		(pin "10"
+			(uuid "a3a56dac-5529-4cf1-b807-e2fd8532e857")
+		)
+		(pin "12"
+			(uuid "3eb6b2df-65ef-4296-be65-ae6d2b336875")
+		)
+		(pin "17"
+			(uuid "3cb1b6fd-95b3-4b44-b65d-193b32d9fc6c")
+		)
+		(pin "23"
+			(uuid "b162a4e9-3f08-458e-a128-eba3d41904df")
+		)
+		(pin "26"
+			(uuid "9adac823-082b-410d-aa99-6571cb74de49")
+		)
+		(pin "19"
+			(uuid "634ced79-0a89-47ed-8e62-2bb5e9da3446")
+		)
+		(pin "5"
+			(uuid "3730f305-de82-4ab1-9474-5c39b8080997")
+		)
+		(pin "21"
+			(uuid "cdbe9d7f-d361-480d-8ca7-77d7e78cdd57")
+		)
+		(pin "20"
+			(uuid "58769d40-9ad6-4c3b-8b44-77fda06f4121")
+		)
+		(pin "28"
+			(uuid "cc00ece4-82c9-4f7e-93ad-4176f3f36e90")
+		)
+		(pin "29"
+			(uuid "1ec3f71d-7067-4de6-8b9e-c87173b9f88a")
+		)
+		(pin "30"
+			(uuid "ea440c96-0390-4cc6-8e1f-497bda4d7922")
+		)
+		(pin "31"
+			(uuid "fe14b370-9de1-4ba6-af06-ef7cec90aeb5")
+		)
+		(pin "32"
+			(uuid "4c19f202-f364-447a-98f6-574cd2d2f61e")
+		)
+		(instances
+			(project "BitRex"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
+					(reference "U12")
 					(unit 1)
 				)
 			)
@@ -13396,7 +15634,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88db2d21-291a-462b-a932-c85d79834a98")
-		(property "Reference" "C128"
+		(property "Reference" "C136"
 			(at 113.792 109.474 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13418,7 +15656,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 111.76 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -13482,7 +15720,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C128")
+					(reference "C136")
 					(unit 1)
 				)
 			)
@@ -13499,7 +15737,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88ef328d-b0dd-4042-9fc6-9bec3edad822")
-		(property "Reference" "C138"
+		(property "Reference" "C146"
 			(at 124.46 150.114 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13585,7 +15823,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C138")
+					(reference "C146")
 					(unit 1)
 				)
 			)
@@ -13602,7 +15840,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89673621-ca5d-4cc3-b409-90e2c6b30e74")
-		(property "Reference" "C102"
+		(property "Reference" "C107"
 			(at 97.028 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13624,7 +15862,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 99.06 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -13688,7 +15926,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C102")
+					(reference "C107")
 					(unit 1)
 				)
 			)
@@ -13706,7 +15944,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8b8c6237-8e6e-4eed-8d5a-adb6e8e3ec21")
-		(property "Reference" "R30"
+		(property "Reference" "R29"
 			(at 89.408 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13768,190 +16006,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "R30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "BM1373_1")
-		(lib_id "MY_Library:BM1373")
-		(at 250.19 182.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8c7529af-e90a-4c95-b5c1-6d3d7c7ca18f")
-		(property "Reference" "U14"
-			(at 252.73 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BM1373"
-			(at 252.73 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "My_Library:BM1373"
-			(at 266.7 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 242.57 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 250.19 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" "X"
-			(at 250.19 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "12"
-			(uuid "440aa38d-fd07-4424-acc3-149389dc6f56")
-		)
-		(pin "2"
-			(uuid "ba1d5ea2-b072-4717-8360-bb62552e869b")
-		)
-		(pin "7"
-			(uuid "84293fc8-b411-492c-b268-7d1d15c5be24")
-		)
-		(pin "3"
-			(uuid "e4d8dd25-5d46-40cd-b45a-2d1a7c3790a2")
-		)
-		(pin "22"
-			(uuid "1e7202f7-cff5-4aa7-821c-1c81592b9e74")
-		)
-		(pin "1"
-			(uuid "004e3933-5272-4041-adc9-ab9b8c4f9d82")
-		)
-		(pin "5"
-			(uuid "900548cf-a903-4c4d-8be5-a25f63877e07")
-		)
-		(pin "17"
-			(uuid "e941d696-b804-402b-82ef-792dc4366006")
-		)
-		(pin "21"
-			(uuid "4fb7f7a4-aee6-4c66-9c14-40e110f4be40")
-		)
-		(pin "4"
-			(uuid "5deab295-6e2e-42d9-a543-0c8d8e14fd2c")
-		)
-		(pin "9"
-			(uuid "ec450727-ec78-455a-80da-b3eee259356e")
-		)
-		(pin "6"
-			(uuid "64116580-be27-4a5c-9a6f-aea2ddc49982")
-		)
-		(pin "10"
-			(uuid "f9342297-1a9b-4c54-aa31-6f598c6f748e")
-		)
-		(pin "11"
-			(uuid "7ad58b62-d0fb-4cd6-8e6c-3b12827674b1")
-		)
-		(pin "8"
-			(uuid "c61129e0-b445-4c04-b6fe-038b6c39a0d2")
-		)
-		(pin "13"
-			(uuid "a9a419ce-bbd1-4e44-aa31-e4e578b629c1")
-		)
-		(pin "14"
-			(uuid "46b832f3-8c61-4265-9893-8cfff4a14bb7")
-		)
-		(pin "15"
-			(uuid "700cee78-48ac-4f97-a5ce-327f61a20d5d")
-		)
-		(pin "16"
-			(uuid "c835dd24-304e-4e45-bc2d-11f566b7cd35")
-		)
-		(pin "18"
-			(uuid "e07dbe29-e05c-4ea0-907f-a9e0ae861d39")
-		)
-		(pin "19"
-			(uuid "b6d02876-b285-4412-a0fd-97df99f0c46c")
-		)
-		(pin "20"
-			(uuid "b487e88e-fd51-4eba-9469-dbff84dd0a60")
-		)
-		(pin "25"
-			(uuid "e41732cf-e00a-4e5e-8fa0-80b8399a5eb0")
-		)
-		(pin "23"
-			(uuid "b9856b91-195e-4d37-b6dd-0ff86df876fd")
-		)
-		(pin "26"
-			(uuid "1dfec1b6-d072-4719-9ac1-9dc9820b315b")
-		)
-		(pin "27"
-			(uuid "7c215e7c-9daa-4884-b237-19ec1c834370")
-		)
-		(pin "28"
-			(uuid "67228da1-36db-4786-8179-a5fe98da3e7e")
-		)
-		(pin "24"
-			(uuid "22c95a64-17d5-449e-b229-a6e5d287fcb0")
-		)
-		(pin "30"
-			(uuid "9c2d31ae-1f0f-4397-bbad-71d524d873fb")
-		)
-		(pin "31"
-			(uuid "51b34d5a-41fd-41db-9195-f160f202aeb1")
-		)
-		(pin "29"
-			(uuid "bfe61663-25f8-43c5-b1d0-312236a9919c")
-		)
-		(pin "32"
-			(uuid "cf5a4f10-72b4-411e-9fbd-b10afd43deb1")
-		)
-		(instances
-			(project "BitRex"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "U14")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -13968,7 +16023,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8cb990a6-c121-4087-b7ee-2e2c377250ea")
-		(property "Reference" "C104"
+		(property "Reference" "C109"
 			(at 124.46 35.052 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13990,7 +16045,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 127 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -14054,7 +16109,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C104")
+					(reference "C109")
 					(unit 1)
 				)
 			)
@@ -14071,7 +16126,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d9a565e-fac0-4f11-a974-6d437ed13201")
-		(property "Reference" "C140"
+		(property "Reference" "C148"
 			(at 161.29 150.368 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14157,7 +16212,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C140")
+					(reference "C148")
 					(unit 1)
 				)
 			)
@@ -14175,7 +16230,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "90458a97-cc06-4af2-a4fd-587092f3fbef")
-		(property "Reference" "#PWR0129"
+		(property "Reference" "#PWR0132"
 			(at 43.18 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -14235,7 +16290,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0129")
+					(reference "#PWR0132")
 					(unit 1)
 				)
 			)
@@ -14254,7 +16309,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "92513acb-63dd-4f14-ba9a-217e4a7268a8")
-		(property "Reference" "#PWR0131"
+		(property "Reference" "#PWR0134"
 			(at 341.63 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -14314,96 +16369,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0131")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mylib7:+0V8")
-		(at 120.65 265.43 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "93044b8d-e6a5-416d-9927-b7a18e46f1ef")
-		(property "Reference" "#U04"
-			(at 119.38 261.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+0V8"
-			(at 112.395 265.43 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 120.65 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 120.65 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 120.65 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" "-"
-			(at 120.65 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a041555d-eaaa-465a-9358-6eb5df5e76e4")
-		)
-		(instances
-			(project "BitRex"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#U04")
+					(reference "#PWR0134")
 					(unit 1)
 				)
 			)
@@ -14422,7 +16388,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "93c4e808-8c61-4d93-92dc-c821f61133c2")
-		(property "Reference" "#PWR0171"
+		(property "Reference" "#PWR0167"
 			(at 278.13 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -14482,7 +16448,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0171")
+					(reference "#PWR0167")
 					(unit 1)
 				)
 			)
@@ -14501,7 +16467,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9688b163-ca0f-4a11-88f1-1680dfcca4b1")
-		(property "Reference" "#PWR0170"
+		(property "Reference" "#PWR0166"
 			(at 222.25 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -14561,7 +16527,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0170")
+					(reference "#PWR0166")
 					(unit 1)
 				)
 			)
@@ -14578,7 +16544,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "97826264-7c6b-456c-b4cd-9244a009ee62")
-		(property "Reference" "C114"
+		(property "Reference" "C119"
 			(at 273.812 36.576 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14600,7 +16566,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 275.59 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -14664,7 +16630,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C114")
+					(reference "C119")
 					(unit 1)
 				)
 			)
@@ -14682,7 +16648,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99f6fd69-ec06-4c19-a87e-180b1efc39a7")
-		(property "Reference" "#PWR0130"
+		(property "Reference" "#PWR0133"
 			(at 62.23 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -14742,7 +16708,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0130")
+					(reference "#PWR0133")
 					(unit 1)
 				)
 			)
@@ -14761,7 +16727,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e4c6e6e-96ab-4a75-9faf-469ff35d790b")
-		(property "Reference" "#PWR0127"
+		(property "Reference" "#PWR0129"
 			(at 341.63 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -14821,7 +16787,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0127")
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)
@@ -14838,7 +16804,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f39df58-6e5c-4a1d-989d-8d771c4abf75")
-		(property "Reference" "C126"
+		(property "Reference" "C134"
 			(at 394.97 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14912,7 +16878,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C126")
+					(reference "C134")
 					(unit 1)
 				)
 			)
@@ -14930,7 +16896,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f8bcdbd-b8c4-4060-994d-0567c1933384")
-		(property "Reference" "#PWR0149"
+		(property "Reference" "#PWR0148"
 			(at 107.95 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -14990,7 +16956,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0149")
+					(reference "#PWR0148")
 					(unit 1)
 				)
 			)
@@ -15007,7 +16973,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a151eafd-6bf6-478e-b6e9-8d3e0bb145f7")
-		(property "Reference" "C149"
+		(property "Reference" "C157"
 			(at 289.56 150.114 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15093,7 +17059,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C149")
+					(reference "C157")
 					(unit 1)
 				)
 			)
@@ -15110,7 +17076,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a2de4419-e7df-459d-bc2a-816525b0cbac")
-		(property "Reference" "C109"
+		(property "Reference" "C114"
 			(at 205.74 35.814 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15132,7 +17098,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 205.74 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -15196,7 +17162,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C109")
+					(reference "C114")
 					(unit 1)
 				)
 			)
@@ -15213,7 +17179,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3e569f6-8df0-48dd-a726-6ddbf69b0f8e")
-		(property "Reference" "R43"
+		(property "Reference" "R37"
 			(at 293.624 197.612 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15275,7 +17241,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "R43")
+					(reference "R37")
 					(unit 1)
 				)
 			)
@@ -15312,7 +17278,7 @@
 				)
 			)
 		)
-		(property "Footprint" "My_Library:Oscillator_SMD_EuroQuartz_XO32-4Pin_3.2x2.5mm"
+		(property "Footprint" "Oscillator:Oscillator_SMD_EuroQuartz_XO32-4Pin_3.2x2.5mm"
 			(at 59.69 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -15334,7 +17300,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LFSPXO076024"
 			(at 59.69 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -15411,7 +17377,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa39b53e-589e-4cea-86b5-bdb83951cac5")
-		(property "Reference" "#PWR0181"
+		(property "Reference" "#PWR0178"
 			(at 121.92 283.21 0)
 			(hide yes)
 			(show_name no)
@@ -15471,7 +17437,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0181")
+					(reference "#PWR0178")
 					(unit 1)
 				)
 			)
@@ -15488,7 +17454,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad824ed5-e3c2-4259-bdb0-8ddd362fde75")
-		(property "Reference" "C98"
+		(property "Reference" "C125"
 			(at 369.824 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15563,7 +17529,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C98")
+					(reference "C125")
 					(unit 1)
 				)
 			)
@@ -15581,7 +17547,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad8d2f3a-49c4-48b3-84ee-38cc0f20bf0a")
-		(property "Reference" "#PWR0178"
+		(property "Reference" "#PWR0174"
 			(at 129.54 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -15641,7 +17607,191 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0178")
+					(reference "#PWR0174")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "BM1373_1")
+		(lib_id "New_Library:BM1373")
+		(at 135.89 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "af427002-30d3-4064-92eb-826a5e53d083")
+		(property "Reference" "U11"
+			(at 138.0333 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BM1373"
+			(at 138.0333 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "My_Library:BM1373"
+			(at 152.4 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 135.89 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "X"
+			(at 135.89 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "35ac0f5d-808c-4d17-be59-660e51c1efb7")
+		)
+		(pin "14"
+			(uuid "6fdd40b8-48d4-45dc-9200-48da8f18bb0d")
+		)
+		(pin "23"
+			(uuid "609ca31b-5456-45fc-987b-40a1783086d2")
+		)
+		(pin "8"
+			(uuid "6de5a409-2aa3-452a-b1d2-5d0d5874231e")
+		)
+		(pin "27"
+			(uuid "146d6849-b62f-4207-91d9-76a40ed2a62a")
+		)
+		(pin "11"
+			(uuid "61c52f10-c53f-4ce5-ab94-d217a702f2c2")
+		)
+		(pin "18"
+			(uuid "c0b23c1d-2d99-4d74-ab2a-c2183f540463")
+		)
+		(pin "1"
+			(uuid "b228f3cc-5e50-44ca-b168-b932b2dfca79")
+		)
+		(pin "9"
+			(uuid "abf3efdb-ac34-4af1-bcc1-a79117c3a9a8")
+		)
+		(pin "13"
+			(uuid "4bee5242-1555-400b-b24d-6976f6df36fc")
+		)
+		(pin "22"
+			(uuid "a0d5e4e3-9903-40f2-b970-a15906c86952")
+		)
+		(pin "24"
+			(uuid "2157eed2-f3f9-4162-af27-70ef40060ef9")
+		)
+		(pin "32"
+			(uuid "894abace-38fa-4777-ab02-4ff6bd67596f")
+		)
+		(pin "6"
+			(uuid "297c5fc1-01fa-4fc4-875f-da4fa0b8e77f")
+		)
+		(pin "10"
+			(uuid "8c09961f-180f-46fa-96e9-9dfa00fc69a8")
+		)
+		(pin "15"
+			(uuid "d3cd9b11-32cc-4a40-98e1-30559598d0ed")
+		)
+		(pin "3"
+			(uuid "53245cfe-3199-4cf1-8f56-228da2954a21")
+		)
+		(pin "19"
+			(uuid "2423ef92-ebae-4c3a-b873-b6c2ce5c6e77")
+		)
+		(pin "7"
+			(uuid "11e1466e-0adf-47d1-b708-8531cc090767")
+		)
+		(pin "5"
+			(uuid "a517fb51-3a82-47e7-967c-067dccde94c3")
+		)
+		(pin "12"
+			(uuid "f6a8c78d-2eb6-463a-a500-e1df257b2586")
+		)
+		(pin "4"
+			(uuid "b5f7cac8-4124-41ee-a5d6-f08adc59f233")
+		)
+		(pin "16"
+			(uuid "68a318e6-71f1-4f4a-afcd-7d5ccd5338aa")
+		)
+		(pin "20"
+			(uuid "9752aa9c-7313-40cc-a720-6e24fc3e47f8")
+		)
+		(pin "17"
+			(uuid "1b3ee987-e0b0-4a70-9940-8f1e9fa32a45")
+		)
+		(pin "21"
+			(uuid "23b99fc7-92af-4095-8999-0bfc53e75632")
+		)
+		(pin "25"
+			(uuid "e3e6c5d0-0677-4f1f-8150-322a45cc7481")
+		)
+		(pin "26"
+			(uuid "5c6e4014-6bb3-4de6-a5c8-538a471b74cf")
+		)
+		(pin "28"
+			(uuid "9c61eef4-c6d6-411b-ae45-dd61c9c0a8cc")
+		)
+		(pin "29"
+			(uuid "a372a150-da81-4eb5-a331-86002b92e244")
+		)
+		(pin "30"
+			(uuid "24bb5deb-f579-4d29-a85e-06e3f3cef470")
+		)
+		(pin "31"
+			(uuid "7f9977b7-0525-4a02-ac21-56078b965e74")
+		)
+		(instances
+			(project "BitRex"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
+					(reference "U11")
 					(unit 1)
 				)
 			)
@@ -15660,7 +17810,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b048a2a0-e5f3-42e7-992e-b2ca275f5a64")
-		(property "Reference" "#PWR0162"
+		(property "Reference" "#PWR0160"
 			(at 90.17 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -15720,7 +17870,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0162")
+					(reference "#PWR0160")
 					(unit 1)
 				)
 			)
@@ -15737,7 +17887,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b0a4e35f-c115-4363-a272-a49fdfb534bc")
-		(property "Reference" "C147"
+		(property "Reference" "C155"
 			(at 262.382 150.622 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15823,7 +17973,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C147")
+					(reference "C155")
 					(unit 1)
 				)
 			)
@@ -15840,7 +17990,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b20e4079-7304-4ad1-a958-76aa9a0c010d")
-		(property "Reference" "C124"
+		(property "Reference" "C132"
 			(at 369.824 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15915,7 +18065,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C124")
+					(reference "C132")
 					(unit 1)
 				)
 			)
@@ -15932,7 +18082,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b2632d84-694c-4ef9-8193-49d21e1923ca")
-		(property "Reference" "C130"
+		(property "Reference" "C138"
 			(at 169.672 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15954,7 +18104,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 167.64 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -16018,7 +18168,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C130")
+					(reference "C138")
 					(unit 1)
 				)
 			)
@@ -16035,7 +18185,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b77e5d52-94d0-4bea-a1c9-cca302038fc0")
-		(property "Reference" "C111"
+		(property "Reference" "C116"
 			(at 226.06 35.814 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16057,7 +18207,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 226.06 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -16121,7 +18271,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C111")
+					(reference "C116")
 					(unit 1)
 				)
 			)
@@ -16140,7 +18290,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be334960-8de8-4435-95c3-92c36c0de8a5")
-		(property "Reference" "#PWR0158"
+		(property "Reference" "#PWR0157"
 			(at 135.89 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -16200,7 +18350,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0158")
+					(reference "#PWR0157")
 					(unit 1)
 				)
 			)
@@ -16217,7 +18367,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c12343a5-5d73-4104-8aa3-ee64376f16f7")
-		(property "Reference" "C157"
+		(property "Reference" "C165"
 			(at 270.764 211.836 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16303,7 +18453,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C157")
+					(reference "C165")
 					(unit 1)
 				)
 			)
@@ -16320,7 +18470,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c138bbd3-084a-47d7-a003-541c845a653c")
-		(property "Reference" "C143"
+		(property "Reference" "C151"
 			(at 205.74 150.114 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16406,7 +18556,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C143")
+					(reference "C151")
 					(unit 1)
 				)
 			)
@@ -16424,7 +18574,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c36d1a50-3e52-4aa2-9e4d-db877fa8ecfb")
-		(property "Reference" "#PWR0172"
+		(property "Reference" "#PWR0168"
 			(at 137.16 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -16484,7 +18634,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0172")
+					(reference "#PWR0168")
 					(unit 1)
 				)
 			)
@@ -16502,7 +18652,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c49c726e-3272-4c20-94b2-cf3b0f748562")
-		(property "Reference" "#PWR0138"
+		(property "Reference" "#PWR0140"
 			(at 170.18 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -16562,7 +18712,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0138")
+					(reference "#PWR0140")
 					(unit 1)
 				)
 			)
@@ -16579,7 +18729,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c537fdc9-46c3-4839-86ea-ea03184a5170")
-		(property "Reference" "C99"
+		(property "Reference" "C126"
 			(at 383.54 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16653,7 +18803,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C99")
+					(reference "C126")
 					(unit 1)
 				)
 			)
@@ -16670,7 +18820,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca4ebbf9-8b74-45a1-b417-6bea637853bd")
-		(property "Reference" "C121"
+		(property "Reference" "C129"
 			(at 327.914 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16745,7 +18895,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C121")
+					(reference "C129")
 					(unit 1)
 				)
 			)
@@ -16764,7 +18914,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ca57c4fc-082f-4e53-82d5-be67a1a60d2a")
-		(property "Reference" "#PWR0167"
+		(property "Reference" "#PWR0163"
 			(at 208.28 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -16824,7 +18974,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0167")
+					(reference "#PWR0163")
 					(unit 1)
 				)
 			)
@@ -16841,7 +18991,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "caec8ca8-869d-491c-b70e-10d0001b4320")
-		(property "Reference" "C135"
+		(property "Reference" "C143"
 			(at 84.074 150.622 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16927,7 +19077,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C135")
+					(reference "C143")
 					(unit 1)
 				)
 			)
@@ -16946,7 +19096,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cba5bf50-bb1d-4229-b1aa-b337c6b06c2e")
-		(property "Reference" "#PWR0165"
+		(property "Reference" "#PWR0162"
 			(at 201.93 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -17006,246 +19156,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0165")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mylib7:+0V8")
-		(at 38.1 38.1 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cbae3e0d-af21-4732-af0d-9d905fbd261f")
-		(property "Reference" "#U03"
-			(at 39.37 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+0V8"
-			(at 41.275 38.1 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 38.1 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 38.1 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" "-"
-			(at 38.1 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "25aac8eb-69df-400b-b8ba-3aecc0848941")
-		)
-		(instances
-			(project "BitRex"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#U03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "New_Library_Sym:TXU0304")
-		(at 149.86 241.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cbf8b03f-2c61-431c-998a-e5f011920ad7")
-		(property "Reference" "U15"
-			(at 148.59 228.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TXU0304PW"
-			(at 148.59 231.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 139.7 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 139.7 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" "D"
-			(at 149.86 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "TXU0304PWR"
-			(at 149.86 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "OrderNr" "296-TXU0304PWRCT-ND"
-			(at 149.86 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3cb9900b-d58c-4065-9460-2099fd1f0142")
-		)
-		(pin "6"
-			(uuid "6aeb4fad-99da-445b-92a3-7d1e81b83ce8")
-		)
-		(pin "9"
-			(uuid "d2032f36-c23c-4db9-b6f7-8cbdd9e00d7b")
-		)
-		(pin "4"
-			(uuid "1c6d6b4e-7657-4a90-b52b-d4733bd6168b")
-		)
-		(pin "2"
-			(uuid "d197d3fa-610e-4a89-81be-421a987075aa")
-		)
-		(pin "13"
-			(uuid "9d6b84b8-7b9d-40b8-ace0-85841e22b2f1")
-		)
-		(pin "8"
-			(uuid "25154033-367f-4bbb-8095-861855f9fcc5")
-		)
-		(pin "5"
-			(uuid "ca5873d4-09bd-42d2-8cbb-38250c1edf21")
-		)
-		(pin "7"
-			(uuid "1c2c66b4-11f3-4eec-948e-2107aa75dd03")
-		)
-		(pin "3"
-			(uuid "8a955852-0fd4-4e93-aeed-48c660c8ce84")
-		)
-		(pin "14"
-			(uuid "620e3673-d9f6-4a3e-b037-3f44aa849b64")
-		)
-		(pin "10"
-			(uuid "366b7f26-2c07-4cde-9792-756ffcd28958")
-		)
-		(pin "12"
-			(uuid "a06a0860-fd22-42b3-a4f5-cdabd6d87b8f")
-		)
-		(pin "11"
-			(uuid "b38755cb-a454-4a87-8198-bcdad1920bfb")
-		)
-		(instances
-			(project "BitRex"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "U15")
+					(reference "#PWR0162")
 					(unit 1)
 				)
 			)
@@ -17262,7 +19173,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd7033de-4246-4742-9a29-db206a2d112f")
-		(property "Reference" "C154"
+		(property "Reference" "C162"
 			(at 164.084 211.836 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17348,7 +19259,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C154")
+					(reference "C162")
 					(unit 1)
 				)
 			)
@@ -17367,7 +19278,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d0d23af8-adf8-4e42-9ff1-3ecebd6d8fee")
-		(property "Reference" "#PWR0160"
+		(property "Reference" "#PWR0159"
 			(at 85.09 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -17427,7 +19338,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0160")
+					(reference "#PWR0159")
 					(unit 1)
 				)
 			)
@@ -17444,7 +19355,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4329c48-28d2-4056-9a1f-1c59e88840aa")
-		(property "Reference" "C144"
+		(property "Reference" "C152"
 			(at 215.9 150.114 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17530,7 +19441,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C144")
+					(reference "C152")
 					(unit 1)
 				)
 			)
@@ -17547,7 +19458,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4e1fffa-ce10-4451-836e-b2a76e839097")
-		(property "Reference" "#PWR0157"
+		(property "Reference" "#PWR0156"
 			(at 295.91 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -17607,7 +19518,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0157")
+					(reference "#PWR0156")
 					(unit 1)
 				)
 			)
@@ -17625,7 +19536,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d53a1368-7bec-4ff7-a430-8af5e1d33e7b")
-		(property "Reference" "#PWR0154"
+		(property "Reference" "#PWR0153"
 			(at 170.18 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -17685,7 +19596,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0154")
+					(reference "#PWR0153")
 					(unit 1)
 				)
 			)
@@ -17702,7 +19613,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d586e7a3-6369-423d-8503-b61f71cd4191")
-		(property "Reference" "C101"
+		(property "Reference" "C106"
 			(at 84.582 35.306 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17724,7 +19635,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 87.63 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -17788,7 +19699,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C101")
+					(reference "C106")
 					(unit 1)
 				)
 			)
@@ -17805,7 +19716,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d5c7a938-fee2-47ad-aebd-ed44ef36140c")
-		(property "Reference" "C112"
+		(property "Reference" "C117"
 			(at 238.76 35.814 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17827,7 +19738,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 238.76 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -17891,7 +19802,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C112")
+					(reference "C117")
 					(unit 1)
 				)
 			)
@@ -17908,7 +19819,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d5edc584-fb1d-4bd3-8f82-e08a65f6f508")
-		(property "Reference" "C159"
+		(property "Reference" "C167"
 			(at 107.95 248.158 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17994,7 +19905,191 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C159")
+					(reference "C167")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "BM1373_3")
+		(lib_id "New_Library:BM1373")
+		(at 135.89 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d693b782-72a8-44c5-a97a-8024af582875")
+		(property "Reference" "U13"
+			(at 138.0333 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BM1373"
+			(at 138.0333 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "My_Library:BM1373"
+			(at 152.4 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 135.89 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "X"
+			(at 135.89 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "7bf235b6-d3c3-4130-b738-eb1a18f6d39a")
+		)
+		(pin "10"
+			(uuid "e913f3c9-496c-441a-8588-9b2f512d994a")
+		)
+		(pin "8"
+			(uuid "535b9056-5ea0-4843-a19e-ec3cd6cb754d")
+		)
+		(pin "7"
+			(uuid "fb8e24d0-00d0-477e-889d-1c53fcb0204f")
+		)
+		(pin "26"
+			(uuid "6a3d028e-ae10-4ae1-b829-a5d7697d89a3")
+		)
+		(pin "21"
+			(uuid "2b5749ce-5102-40f5-baf5-b92ce416d77c")
+		)
+		(pin "11"
+			(uuid "cd2e79c3-09c2-42f8-bc48-203d56c26418")
+		)
+		(pin "9"
+			(uuid "53ded495-3c5d-4dbb-bf08-57ef40b0837a")
+		)
+		(pin "13"
+			(uuid "9b2b5e53-649b-4c09-ab68-1528cc3d64ff")
+		)
+		(pin "16"
+			(uuid "83868dd1-a31d-44d5-b2ad-b99428992aac")
+		)
+		(pin "18"
+			(uuid "f06dfd3a-6bdf-448a-93c1-8d7b3f58cba5")
+		)
+		(pin "20"
+			(uuid "bd6c4cd1-6db4-4faa-8c08-56f2267545ca")
+		)
+		(pin "19"
+			(uuid "4b1f79da-6a7a-4743-ab5d-0c0230fbee80")
+		)
+		(pin "14"
+			(uuid "bc268c98-1ca6-421e-ae8e-02fad763d3d6")
+		)
+		(pin "6"
+			(uuid "0c3b410e-e5dc-421c-b86f-53ffbbf4dd66")
+		)
+		(pin "23"
+			(uuid "0ba71fcc-ac2e-4623-88e1-09e035c26740")
+		)
+		(pin "25"
+			(uuid "ddd2f34f-e687-41fb-8e7a-37211bd48944")
+		)
+		(pin "5"
+			(uuid "88549bcb-68ad-4ecd-b4c0-bd1c2a4686ff")
+		)
+		(pin "24"
+			(uuid "a78a43de-792c-4735-b1e0-4cd1f32ca495")
+		)
+		(pin "1"
+			(uuid "582ef00f-ee8b-47ba-b20d-2301e39ee960")
+		)
+		(pin "3"
+			(uuid "3b7bfbec-fba6-46cc-a237-0652ae4f9524")
+		)
+		(pin "12"
+			(uuid "ff91a7ce-6868-4b19-a5c5-8e9377e39c47")
+		)
+		(pin "2"
+			(uuid "7cbfe8b9-25be-4442-a7b6-f3e7e6bfe19e")
+		)
+		(pin "17"
+			(uuid "b8f157fa-65a5-440c-bfe4-8d92c9d01543")
+		)
+		(pin "22"
+			(uuid "aa2aecf4-5698-4b08-a29b-05a698d15fbc")
+		)
+		(pin "15"
+			(uuid "303155e8-ea81-4aef-8e94-94b9dce99051")
+		)
+		(pin "27"
+			(uuid "69968967-3556-434d-888f-1828cb78122c")
+		)
+		(pin "28"
+			(uuid "94e8d002-746d-4e97-b1c7-568429afce0b")
+		)
+		(pin "29"
+			(uuid "e699db44-6d47-4509-ab45-f1ff1a5bbc95")
+		)
+		(pin "30"
+			(uuid "1052cc59-3275-4c6a-a83c-d7acf8ccc20f")
+		)
+		(pin "31"
+			(uuid "3cd1ac12-f874-4722-b4cc-91357b3b9572")
+		)
+		(pin "32"
+			(uuid "824d5bd4-acc8-4eb4-b4d7-4dda7befd223")
+		)
+		(instances
+			(project "BitRex"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
+					(reference "U13")
 					(unit 1)
 				)
 			)
@@ -18012,7 +20107,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7f8f478-d0a3-46d8-8936-e72a5c48ea3b")
-		(property "Reference" "#PWR0150"
+		(property "Reference" "#PWR0149"
 			(at 163.83 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -18072,7 +20167,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0150")
+					(reference "#PWR0149")
 					(unit 1)
 				)
 			)
@@ -18091,7 +20186,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d954461b-eb2c-4f9c-b3fb-9f371906ec07")
-		(property "Reference" "#PWR0168"
+		(property "Reference" "#PWR0164"
 			(at 107.95 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -18151,7 +20246,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0168")
+					(reference "#PWR0164")
 					(unit 1)
 				)
 			)
@@ -18168,7 +20263,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df305a6c-e0b8-43b6-8a84-7d5f7c7427cf")
-		(property "Reference" "C156"
+		(property "Reference" "C164"
 			(at 223.52 211.836 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18254,7 +20349,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C156")
+					(reference "C164")
 					(unit 1)
 				)
 			)
@@ -18271,7 +20366,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e083bf10-a6f5-46db-bf6a-eaa00bcfe09b")
-		(property "Reference" "#PWR0163"
+		(property "Reference" "#PWR0161"
 			(at 175.26 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -18331,7 +20426,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0163")
+					(reference "#PWR0161")
 					(unit 1)
 				)
 			)
@@ -18348,7 +20443,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0ca69ca-7380-47ad-a381-272764f4d640")
-		(property "Reference" "R44"
+		(property "Reference" "R38"
 			(at 83.312 199.136 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18410,7 +20505,109 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "R44")
+					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "+0V8_1")
+		(lib_id "New_Library:+0V8")
+		(at 38.1 38.1 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e16c8a66-4fab-4b0f-9229-e52f861008a7")
+		(property "Reference" "#PWR0128"
+			(at 39.37 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+0V8"
+			(at 41.91 38.0999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 38.1 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "-"
+			(at 38.1 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Protoflow_Source" "kicad"
+			(at 36.83 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1fc973f-1467-40d1-87b0-dd7888f320bf")
+		)
+		(instances
+			(project "BitRex"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
+					(reference "#PWR0128")
 					(unit 1)
 				)
 			)
@@ -18427,7 +20624,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e210a455-09f2-4fa1-b40e-e68177c4c2f7")
-		(property "Reference" "C119"
+		(property "Reference" "C124"
 			(at 353.06 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18501,7 +20698,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C119")
+					(reference "C124")
 					(unit 1)
 				)
 			)
@@ -18520,7 +20717,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e3b7a620-96a3-4442-bc5e-9ebb1fdb83f8")
-		(property "Reference" "#PWR0169"
+		(property "Reference" "#PWR0165"
 			(at 163.83 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -18580,7 +20777,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0169")
+					(reference "#PWR0165")
 					(unit 1)
 				)
 			)
@@ -18597,7 +20794,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e460997f-9225-4484-9213-717237d1aa2d")
-		(property "Reference" "C103"
+		(property "Reference" "C108"
 			(at 108.712 35.306 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18619,7 +20816,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 110.49 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -18683,7 +20880,108 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C103")
+					(reference "C108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "New_Library:+0V8")
+		(at 120.65 265.43 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e462985f-647f-4e44-970c-de49deb601a0")
+		(property "Reference" "#PWR0177"
+			(at 119.38 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+0V8"
+			(at 116.84 265.4299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 120.65 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "-"
+			(at 120.65 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Protoflow_Source" "kicad"
+			(at 121.92 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec8d4b5d-273e-489c-945d-9d9fb55a0c1b")
+		)
+		(instances
+			(project "BitRex"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
+					(reference "#PWR0177")
 					(unit 1)
 				)
 			)
@@ -18700,7 +20998,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9ad6385-9231-4419-8481-f47971b1e592")
-		(property "Reference" "C137"
+		(property "Reference" "C145"
 			(at 108.204 150.368 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18786,7 +21084,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C137")
+					(reference "C145")
 					(unit 1)
 				)
 			)
@@ -18804,7 +21102,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec0ab1b9-2e09-477f-b621-e06ff59a97fa")
-		(property "Reference" "R35"
+		(property "Reference" "R32"
 			(at 205.74 84.836 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18866,7 +21164,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "R35")
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -18884,7 +21182,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eca081c5-a34b-4dd9-9d9a-f0c62a4795cb")
-		(property "Reference" "R46"
+		(property "Reference" "R39"
 			(at 88.138 199.136 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18946,7 +21244,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "R46")
+					(reference "R39")
 					(unit 1)
 				)
 			)
@@ -18963,7 +21261,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed693fc7-25c0-40e9-9293-46db260c5f4e")
-		(property "Reference" "C146"
+		(property "Reference" "C154"
 			(at 241.3 150.114 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19049,7 +21347,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C146")
+					(reference "C154")
 					(unit 1)
 				)
 			)
@@ -19066,7 +21364,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee1b993e-d1fb-4cb4-a604-1f52627fa9e4")
-		(property "Reference" "R36"
+		(property "Reference" "R33"
 			(at 287.528 84.582 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19128,7 +21426,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "R36")
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -19145,7 +21443,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef777272-e006-4291-b98a-77db900466ea")
-		(property "Reference" "C151"
+		(property "Reference" "C159"
 			(at 100.584 211.836 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19231,7 +21529,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C151")
+					(reference "C159")
 					(unit 1)
 				)
 			)
@@ -19248,7 +21546,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f2f49e0c-555e-4e4c-b848-361d3c03abd7")
-		(property "Reference" "C116"
+		(property "Reference" "C121"
 			(at 297.434 36.068 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19270,7 +21568,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 299.72 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -19334,7 +21632,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C116")
+					(reference "C121")
 					(unit 1)
 				)
 			)
@@ -19351,7 +21649,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f60d57d9-8895-47b1-959b-cdad3b9a6b9d")
-		(property "Reference" "C115"
+		(property "Reference" "C120"
 			(at 285.75 36.576 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19373,7 +21671,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 288.29 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -19437,7 +21735,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C115")
+					(reference "C120")
 					(unit 1)
 				)
 			)
@@ -19533,7 +21831,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7168b5f-be00-441d-8e16-034c26e58a96")
-		(property "Reference" "C158"
+		(property "Reference" "C166"
 			(at 278.384 211.836 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19619,7 +21917,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C158")
+					(reference "C166")
 					(unit 1)
 				)
 			)
@@ -19636,7 +21934,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7705dee-3ef5-4dd7-adc9-a1e772faf0d3")
-		(property "Reference" "#PWR0173"
+		(property "Reference" "#PWR0169"
 			(at 160.02 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -19697,7 +21995,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0173")
+					(reference "#PWR0169")
 					(unit 1)
 				)
 			)
@@ -19714,7 +22012,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f79688fa-00f4-41a3-809d-0e50f6a5eab2")
-		(property "Reference" "C106"
+		(property "Reference" "C111"
 			(at 157.48 35.052 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19736,7 +22034,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 160.02 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -19800,7 +22098,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C106")
+					(reference "C111")
 					(unit 1)
 				)
 			)
@@ -19922,7 +22220,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fba0c413-a638-4158-bda7-ef2e7d4e6f96")
-		(property "Reference" "C132"
+		(property "Reference" "C140"
 			(at 228.854 108.712 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19944,7 +22242,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 226.06 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -20008,7 +22306,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C132")
+					(reference "C140")
 					(unit 1)
 				)
 			)
@@ -20025,7 +22323,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd3b316a-aa21-45dd-8549-14549ca29140")
-		(property "Reference" "C125"
+		(property "Reference" "C133"
 			(at 383.54 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20099,7 +22397,7 @@
 		(instances
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "C125")
+					(reference "C133")
 					(unit 1)
 				)
 			)
