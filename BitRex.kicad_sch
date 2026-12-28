@@ -814,6 +814,158 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -1046,16 +1198,22 @@
 		)
 	)
 	(junction
-		(at 35.56 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0881d2ad-784d-4877-aaf1-ec750671a9a7")
-	)
-	(junction
 		(at 78.74 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0f9e4387-a413-4825-97c1-1ddee0a9551f")
+	)
+	(junction
+		(at 57.15 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1724121e-4286-4184-89a4-b40bca188746")
+	)
+	(junction
+		(at 35.56 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17a94ba5-c7d1-49c1-8ef6-f6bde3d8121e")
 	)
 	(junction
 		(at 68.58 44.45)
@@ -1068,6 +1226,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1bf1a7c8-58f1-4541-be6d-4d4e3ad7d6ff")
+	)
+	(junction
+		(at 52.07 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1c23ca9d-6881-48d2-8379-78eb670cf789")
 	)
 	(junction
 		(at 57.15 52.07)
@@ -1094,16 +1258,16 @@
 		(uuid "5f2c9a61-25b4-4980-be67-90472dd62209")
 	)
 	(junction
+		(at 68.58 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "668c887b-b228-4c88-8f9c-289b3f03be9c")
+	)
+	(junction
 		(at 57.15 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8efb69f5-3b9f-45e2-8909-b862d2fd8988")
-	)
-	(junction
-		(at 52.07 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9fe18841-6245-4488-9442-4ec927e17bef")
 	)
 	(junction
 		(at 71.12 66.04)
@@ -1139,6 +1303,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 54.61) (xy 57.15 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0af47f32-1c9c-4ef0-84f9-eacce9f70db0")
+	)
+	(wire
+		(pts
 			(xy 134.62 58.42) (xy 134.62 85.09)
 		)
 		(stroke
@@ -1149,7 +1323,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 52.07) (xy 68.58 57.15)
+			(xy 68.58 52.07) (xy 68.58 54.61)
 		)
 		(stroke
 			(width 0)
@@ -1299,6 +1473,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 54.61) (xy 68.58 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d12707e-ed3a-4559-b487-54979a6df214")
+	)
+	(wire
+		(pts
 			(xy 57.15 44.45) (xy 57.15 49.53)
 		)
 		(stroke
@@ -1419,6 +1603,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 54.61) (xy 68.58 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57fccee0-ebe2-44ad-90e1-898e37aa5c79")
+	)
+	(wire
+		(pts
 			(xy 68.58 52.07) (xy 73.66 52.07)
 		)
 		(stroke
@@ -1529,7 +1723,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 52.07) (xy 57.15 55.88)
+			(xy 57.15 52.07) (xy 57.15 54.61)
 		)
 		(stroke
 			(width 0)
@@ -1639,6 +1833,16 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 52.07) (xy 52.07 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab822231-005a-4933-a022-927691b44be6")
+	)
+	(wire
+		(pts
 			(xy 100.33 97.79) (xy 139.7 97.79)
 		)
 		(stroke
@@ -1686,6 +1890,16 @@
 			(type default)
 		)
 		(uuid "b54d23c8-d7e5-4116-bf65-c63bdb16afe6")
+	)
+	(wire
+		(pts
+			(xy 35.56 52.07) (xy 39.37 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b830ec6c-02ca-492c-8dcd-ef6bca43ba21")
 	)
 	(wire
 		(pts
@@ -1819,16 +2033,6 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 52.07) (xy 52.07 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9aa0982-1731-4269-ab05-904f39b16a66")
-	)
-	(wire
-		(pts
 			(xy 100.33 100.33) (xy 139.7 100.33)
 		)
 		(stroke
@@ -1886,6 +2090,16 @@
 			(type default)
 		)
 		(uuid "f43c5d93-6291-4113-b75c-c26c77117233")
+	)
+	(wire
+		(pts
+			(xy 57.15 54.61) (xy 59.69 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f958e96f-5192-468a-a225-e610f5453b79")
 	)
 	(wire
 		(pts
@@ -1999,6 +2213,141 @@
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:FerriteBead_Small")
+		(at 62.23 54.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "283dbc82-09ca-4b85-978d-aeb7f424c8fc")
+		(property "Reference" "FB4"
+			(at 60.198 52.578 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BLE32SN120SN1L"
+			(at 57.404 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1210_3225Metric_Pad1.30x2.65mm_HandSolder"
+			(at 62.23 56.388 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ferrite bead, small symbol"
+			(at 62.23 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5597997"
+			(at 62.23 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "D"
+			(at 62.23 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderNr" "490-BLE32SN120SN1LCT-ND"
+			(at 62.23 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "BLE32SN120SN1L"
+			(at 62.23 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C5597997"
+			(at 62.23 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35eb0888-48de-47b1-a078-dc67b2e0c4b6")
+		)
+		(pin "2"
+			(uuid "5054948a-5836-45fd-baf9-66505b1d015e")
+		)
+		(instances
+			(project "BitRex"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "FB4")
 					(unit 1)
 				)
 			)
@@ -3000,6 +3349,86 @@
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR0213")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 43.18 52.07 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c8ff1fb3-146d-427b-8eab-2295c419915e")
+		(property "Reference" "F1"
+			(at 43.18 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fuse 30A"
+			(at 43.18 48.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "My_Library:Fuseholder_Blade_Mini_Keystone_3568"
+			(at 43.18 53.848 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 43.18 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f45d0428-b414-492a-8c01-f95cf030cdc3")
+		)
+		(pin "2"
+			(uuid "003c99ce-4dfc-4a19-8fb6-277db89791e9")
+		)
+		(instances
+			(project "BitRex"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "F1")
 					(unit 1)
 				)
 			)

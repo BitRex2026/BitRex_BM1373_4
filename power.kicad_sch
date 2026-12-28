@@ -11671,7 +11671,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "02a2ade7-c58b-4047-b39e-cd9c02087066")
-		(property "Reference" "JP2"
+		(property "Reference" "JP1"
 			(at 88.9 246.634 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11762,7 +11762,7 @@
 			)
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "JP2")
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -15459,7 +15459,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "24bfeb58-4cdf-470c-a708-7d712cd31970")
-		(property "Reference" "JP1"
+		(property "Reference" "JP2"
 			(at 152.4 71.374 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15549,7 +15549,7 @@
 			)
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "JP1")
+					(reference "JP2")
 					(unit 1)
 				)
 			)
