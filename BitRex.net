@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "E:\\NERD\\002-Proj\\001-BitRex\\006\\BitRex.kicad_sch")
-		(date "2026-12-15T21:43:49")
+		(date "2026-12-27T22:41:59")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -13520,7 +13520,7 @@
 		(comp
 			(ref "C143")
 			(value "1uF 16V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -13528,7 +13528,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13587,7 +13587,7 @@
 		(comp
 			(ref "C144")
 			(value "1uF 16V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -13595,7 +13595,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13654,7 +13654,7 @@
 		(comp
 			(ref "C145")
 			(value "1uF 16V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -13662,7 +13662,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13721,7 +13721,7 @@
 		(comp
 			(ref "C146")
 			(value "1uF 16V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -13729,7 +13729,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13788,7 +13788,7 @@
 		(comp
 			(ref "C147")
 			(value "1uF 16V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -13796,7 +13796,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13855,7 +13855,7 @@
 		(comp
 			(ref "C148")
 			(value "1uF 16V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -13863,7 +13863,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13922,7 +13922,7 @@
 		(comp
 			(ref "C149")
 			(value "1uF 16V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -13930,7 +13930,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13989,7 +13989,7 @@
 		(comp
 			(ref "C150")
 			(value "1uF 16V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -13997,7 +13997,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14056,7 +14056,7 @@
 		(comp
 			(ref "C151")
 			(value "1uF 16V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -14064,7 +14064,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14123,7 +14123,7 @@
 		(comp
 			(ref "C152")
 			(value "1uF 16V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -14131,7 +14131,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14190,7 +14190,7 @@
 		(comp
 			(ref "C153")
 			(value "1uF 16V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -14198,7 +14198,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14257,7 +14257,7 @@
 		(comp
 			(ref "C154")
 			(value "1uF 16V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -14265,7 +14265,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14324,7 +14324,7 @@
 		(comp
 			(ref "C155")
 			(value "1uF 16V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -14332,7 +14332,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14391,7 +14391,7 @@
 		(comp
 			(ref "C156")
 			(value "1uF 16V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -14399,7 +14399,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14458,7 +14458,7 @@
 		(comp
 			(ref "C157")
 			(value "1uF 16V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -14466,7 +14466,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14525,7 +14525,7 @@
 		(comp
 			(ref "C158")
 			(value "1uF 16V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -14533,7 +14533,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14592,7 +14592,7 @@
 		(comp
 			(ref "C159")
 			(value "1uF 50V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -14600,7 +14600,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14659,7 +14659,7 @@
 		(comp
 			(ref "C160")
 			(value "1uF 50V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -14667,7 +14667,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14726,7 +14726,7 @@
 		(comp
 			(ref "C161")
 			(value "1uF 50V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -14734,7 +14734,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14793,7 +14793,7 @@
 		(comp
 			(ref "C162")
 			(value "1uF 50V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -14801,7 +14801,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14860,7 +14860,7 @@
 		(comp
 			(ref "C163")
 			(value "1uF 50V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -14868,7 +14868,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14927,7 +14927,7 @@
 		(comp
 			(ref "C164")
 			(value "1uF 50V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -14935,7 +14935,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14994,7 +14994,7 @@
 		(comp
 			(ref "C165")
 			(value "1uF 50V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -15002,7 +15002,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -15061,7 +15061,7 @@
 		(comp
 			(ref "C166")
 			(value "1uF 50V")
-			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
 					(name "DK")
@@ -15069,7 +15069,7 @@
 				(field
 					(name "PARTNO") "EMK105BJ105MV-F")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -22457,8 +22457,8 @@
 			)
 			(node
 				(ref "D1")
-				(pin "1")
-				(pinfunction "A1_1")
+				(pin "2")
+				(pinfunction "A2_2")
 				(pintype "passive")
 			)
 			(node
@@ -22943,7 +22943,7 @@
 		)
 		(net
 			(code "41")
-			(name "Net-(D1-A2)")
+			(name "Net-(D1-A1)")
 			(class "Default")
 			(node
 				(ref "C1")
@@ -22952,8 +22952,8 @@
 			)
 			(node
 				(ref "D1")
-				(pin "2")
-				(pinfunction "A2_2")
+				(pin "1")
+				(pinfunction "A1_1")
 				(pintype "passive")
 			)
 			(node
